@@ -1,5 +1,5 @@
 Welcome to the AutoPlug-Client documentation!
-`
+
 autoplug-config:
 
   server:
@@ -64,4 +64,3 @@ autoplug-config:
   #  jar: auto-detect <- If you have more than 2 jars in your main folder, you can specify the jar we should look for by entering its name below without the file extension. That could look like this: (Your jars file name: AwesomeServer.jar)
   #  #server-jar: AwesomeServer
   #  #The auto-detect feature will scan through your main directory and find the first jar with another name than AutoPlug.jar
-`
